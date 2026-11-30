@@ -1,0 +1,10 @@
+Content notes for owner
+
+- Dates intentionally show month + year only (or year ranges).
+- ICMAB-CSIC: May 2025 – Present, based on the user's correction.
+- University of Perugia research associate: May 2024 – May 2025, based on the user's correction.
+- JPhD 2026 described as a main coordination role, not sole organizer.
+- JPhD photographs are intentionally marked as coming soon.
+- Public CV omits date of birth, street address and phone numbers.
+- Google Scholar page was rate-limited during automated retrieval; the profile link is included for readers.
+- TMD four-phonon record is marked as a preprint, arXiv:2609.17270.
