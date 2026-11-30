@@ -3,3 +3,138 @@
 @media(max-width:900px){.main-nav{gap:14px}.main-nav a{font-size:10px}.hero{min-height:620px}.hero-visual{min-height:430px}.portrait-frame{width:78%}.hero-orbit.orbit-one{width:390px;height:290px}.hero-orbit.orbit-two{width:430px;height:340px}.toolbox-grid{grid-template-columns:repeat(2,1fr)}.mobility-panel{grid-template-columns:.7fr 1.5fr 30px;padding:28px}.mobility-items{gap:12px}.mobility-symbol{font-size:40px}}
 @media(max-width:700px){html{scroll-padding-top:72px}.site-header{height:70px;padding:0 22px}.menu-toggle{display:flex;flex-direction:column;gap:5px;background:transparent;border:0;padding:10px;z-index:17}.menu-toggle span{width:22px;height:2px;background:var(--navy);transition:transform .2s}.menu-toggle[aria-expanded=true] span:first-child{transform:translateY(3.5px) rotate(45deg)}.menu-toggle[aria-expanded=true] span:last-child{transform:translateY(-3.5px) rotate(-45deg)}.main-nav{position:absolute;top:69px;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);display:none;flex-direction:column;align-items:stretch;padding:18px 24px 24px;gap:0}.main-nav.open{display:flex}.main-nav a{padding:13px 0;border-bottom:1px solid var(--line);font-size:12px}.main-nav .nav-contact{border:0;border-radius:0;padding:13px 0}.hero{grid-template-columns:1fr;padding:64px 24px 75px;min-height:auto;gap:20px}.hero-copy{padding-bottom:0}.eyebrow{font-size:8px;margin-bottom:19px}h1{font-size:clamp(47px,13vw,68px);margin-bottom:19px}.hero-intro{font-size:13px;max-width:520px}.hero-current{font-size:10px;flex-wrap:wrap}.hero-visual{min-height:395px;margin-top:5px}.portrait-frame{width:min(280px,70%);height:350px}.hero-orbit.orbit-one{width:330px;height:260px}.hero-orbit.orbit-two{width:365px;height:300px}.note-top{top:38px;right:3px}.note-bottom{bottom:43px;left:0}.hero-index{bottom:7px;right:4px}.hero-bottom{left:24px;right:24px;bottom:20px;font-size:7px}.scroll-line{width:34px}.hero-stamp{top:35px;right:22px;font-size:7px}.intro-strip{padding:18px 24px;grid-template-columns:1fr 1fr;gap:14px}.strip-item{font-size:9px}.section{padding:78px 24px}.section-kicker{font-size:8px;gap:9px;margin-bottom:37px}.section-kicker span:last-child{font-size:7px}.about-grid{grid-template-columns:1fr;gap:20px}.about-heading h2,.section-heading-row h2{font-size:48px}.big-asterisk{font-size:50px;margin-top:10px}.about-text .lead{font-size:17px}.about-text{font-size:12px}.pillars{grid-template-columns:1fr;gap:10px;margin-top:38px}.pillar{min-height:190px;padding:20px}.pillar-icon{margin-top:10px}.pillar p{max-width:450px;margin-bottom:14px}.section-heading-row{display:block;margin-bottom:35px}.section-heading-row>p{margin-top:18px;max-width:500px}.section-journey{padding-left:24px;padding-right:24px}.journey-grid{grid-template-columns:1fr;gap:38px}.timeline-entry h3{font-size:17px}.mobility-panel{grid-template-columns:1fr;padding:27px 24px;gap:23px;margin-top:45px}.mobility-panel h3{font-size:29px}.mobility-items{grid-template-columns:1fr;gap:18px}.mobility-symbol{position:absolute;right:20px;top:20px;font-size:38px}.project-grid{grid-template-columns:1fr;gap:36px}.project-image{height:235px}.project-card h3{font-size:25px}.section-publications{padding-left:24px;padding-right:24px}.publication{grid-template-columns:40px 1fr 32px;gap:10px;padding:19px 0}.publication .pub-year{font-size:9px}.pub-main h3{font-size:14px}.pub-main p{font-size:9px;line-height:1.6}.pub-type{font-size:7px}.pub-link{width:30px;height:30px}.toolbox-grid{grid-template-columns:1fr;gap:9px}.toolbox-card{min-height:auto;padding:21px}.toolbox-icon{margin:13px 0 5px}.toolbox-card h3{font-size:18px}.toolbox-card p{font-size:10px}.languages-block{grid-template-columns:1fr;gap:19px;margin-top:50px}.languages-block h3{font-size:28px}.language-list{grid-template-columns:1fr 1fr;gap:0 18px}.beyond-card{grid-template-columns:1fr}.beyond-card>div:first-child{padding:28px 24px}.beyond-card h2{font-size:42px}.beyond-art{min-height:210px}.contact-section{padding:24px 24px 0}.contact-main{padding:55px 0;grid-template-columns:1fr;gap:40px}.contact-main h2{font-size:56px}.contact-side a{grid-template-columns:.8fr 2fr 18px}.contact-side strong{font-size:9px}.site-footer{gap:12px;flex-wrap:wrap;font-size:7px}.site-footer .brand{width:100%}.dialog-content{padding:38px 25px}.dialog-content h2{font-size:29px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+
+/* =====================================
+   TYPOGRAPHY & PROPORTION REFINEMENT
+   ===================================== */
+
+/* General readability */
+body {
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+/* Navigation */
+.main-nav a,
+.text-link {
+  font-size: 14px;
+}
+
+/* Hero */
+.hero-intro {
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 550px;
+}
+
+.hero-current {
+  font-size: 13px;
+}
+
+.button {
+  font-size: 13px;
+}
+
+/* Intro strip */
+.strip-item {
+  font-size: 13px;
+}
+
+/* About */
+.about-text {
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.about-text .lead {
+  font-size: 22px;
+}
+
+/* Timeline */
+.timeline-entry h3 {
+  font-size: 21px;
+}
+
+.timeline-entry p:not(.timeline-place) {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.timeline-place {
+  font-size: 13px;
+}
+
+/* Projects */
+.project-card h3 {
+  font-size: 30px;
+}
+
+.project-card > button > p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Publications */
+.pub-main h3 {
+  font-size: 20px;
+}
+
+.pub-main p {
+  font-size: 13px;
+}
+
+/* Skills */
+.toolbox-card h3 {
+  font-size: 21px;
+}
+
+.toolbox-card p {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.language-list > div {
+  font-size: 14px;
+}
+
+/* Beyond work and contact */
+.beyond-card p:not(.mini-label) {
+  font-size: 15px;
+}
+
+.contact-main > div:first-child > p:not(.mini-label) {
+  font-size: 15px;
+}
+
+/* Modal */
+.dialog-content > p:not(.mini-label) {
+  font-size: 15px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  body {
+    font-size: 16px;
+  }
+
+  .hero-intro {
+    font-size: 16px;
+  }
+
+  .about-text {
+    font-size: 15px;
+  }
+
+  .project-card h3 {
+    font-size: 25px;
+  }
+
+  .project-card > button > p {
+    font-size: 14px;
+  }
+
+  .section {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+}
