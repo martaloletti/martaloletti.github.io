@@ -134,11 +134,13 @@ body {
   }
 
   .section {
-    padding-top: 75px;
-    padding-bottom: 75px;
+    padding-top: 55px;
+    padding-bottom: 55px;
   }
 }
-
+.section.linkedin-section {
+  padding-top: 35px;
+}
 
 /* Bigger labels around the profile photo */
 .portrait-note {
