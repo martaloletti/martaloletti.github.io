@@ -22,17 +22,17 @@ body {
 
 /* Hero */
 .hero-intro {
-  font-size: 18px;
+  font-size: 20px;
   line-height: 1.8;
   max-width: 550px;
 }
 
 .hero-current {
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .button {
-  font-size: 13px;
+  font-size: 15px;
 }
 
 /* Intro strip */
@@ -42,7 +42,7 @@ body {
 
 /* About */
 .about-text {
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.85;
 }
 
@@ -52,16 +52,16 @@ body {
 
 /* Timeline */
 .timeline-entry h3 {
-  font-size: 21px;
+  font-size: 24px;
 }
 
 .timeline-entry p:not(.timeline-place) {
-  font-size: 14px;
+  font-size: 18px;
   line-height: 1.8;
 }
 
 .timeline-place {
-  font-size: 13px;
+  font-size: 16px;
 }
 
 /* Projects */
@@ -89,26 +89,26 @@ body {
 }
 
 .toolbox-card p {
-  font-size: 13px;
+  font-size: 16px;
   line-height: 1.8;
 }
 
 .language-list > div {
-  font-size: 14px;
+  font-size: 21px;
 }
 
 /* Beyond work and contact */
 .beyond-card p:not(.mini-label) {
-  font-size: 15px;
+  font-size: 19px;
 }
 
 .contact-main > div:first-child > p:not(.mini-label) {
-  font-size: 15px;
+  font-size: 18px;
 }
 
 /* Modal */
 .dialog-content > p:not(.mini-label) {
-  font-size: 15px;
+  font-size: 18px;
 }
 
 /* Mobile */
