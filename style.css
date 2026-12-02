@@ -138,3 +138,30 @@ body {
     padding-bottom: 75px;
   }
 }
+
+
+/* Bigger labels around the profile photo */
+.portrait-note {
+  font-size: 13px;
+  padding: 13px 17px;
+  letter-spacing: 0.08em;
+}
+
+/* Enlarge the decorative symbols */
+.note-star {
+  font-size: 21px;
+}
+
+.note-square {
+  width: 11px;
+  height: 11px;
+}
+
+/* Adjust for smartphones */
+@media (max-width: 700px) {
+  .portrait-note {
+    font-size: 10px;
+    padding: 10px 12px;
+  }
+}
+
